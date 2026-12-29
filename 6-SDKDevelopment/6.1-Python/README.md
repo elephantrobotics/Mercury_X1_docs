@@ -204,6 +204,9 @@ pip install pymycobot --upgrade
 ## Basic Usage of Python
 
 ```python
+from pymycobot import Mercury
+
+ml = Mercury('/dev/left_arm')
 mr = Mercury('/dev/right_arm')
 
 ml.power_on()
